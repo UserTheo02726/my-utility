@@ -1,0 +1,122 @@
+# ==============================================================================
+# Ghostty Terminal Configuration (全功能·跨平台丝滑版)
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. 字体排版 (多字体回退链，兼顾英文、中文与图标符号)
+# ------------------------------------------------------------------------------
+# 优先匹配英文/代码字体，若缺字则依次向下回退
+font-family = "Maple Mono NF CN"
+font-family = "ComicShannsMono Nerd Font"
+font-family = "LXGW WenKai GB Screen"
+
+font-size = 14.5
+adjust-cell-height = 2
+
+# ------------------------------------------------------------------------------
+# 2. 视觉美学与色彩 (Catppuccin Mocha + 调色板备选)
+# ------------
+
+# macOS 专属沉浸式标题栏（在 Linux / Windows 下会被安全忽略，不影响跨平台运行）
+macos-titlebar-style = transparent
+
+# ------------------------------------------------------------------------------
+# 4. 光标与着色器特效 (Cursor & Shaders)
+# ------------------------------------------------------------------------------
+cursor-style = bar
+cursor-style-blink = true
+cursor-opacity = 0.8
+
+# ------------------------------------------------------------------------------
+# 5. 鼠标与剪贴板 (直觉化丝滑交互与安全防护)
+# ------------------------------------------------------------------------------
+mouse-hide-while-typing = true
+copy-on-select = clipboard
+clipboard-paste-protection = true
+clipboard-paste-bracketed-safe = true
+right-click-action = paste
+
+# ------------------------------------------------------------------------------
+# 6. 下拉/快速终端 (Quick Terminal / Quake 模式)
+# ------------------------------------------------------------------------------
+quick-terminal-position = top
+quick-terminal-screen = mouse
+quick-terminal-autohide = true
+quick-terminal-animation-duration = 0.15
+
+# ------------------------------------------------------------------------------
+# 7. Shell 集成、系统通知与生命周期
+# ------------------------------------------------------------------------------
+# 自动探测当前系统的 Shell（zsh/bash/fish 等），保障多平台通用
+shell-integration = detect
+
+initial-window = true
+quit-after-last-window-closed = true
+notify-on-command-finish = always
+scrollback-limit = 25000000------------------------------------------------------------------
+# 默认启用高质感低疲劳主题
+theme = Catppuccin Mocha
+# theme = Andromeda
+
+# 窗口透明度与毛玻璃模糊效果
+background-opacity = 0.85
+background-blur-radius = 30
+
+# [备选 Dracula 调色板] 若需切换为纯粹 Dracula 配色，可注释上方 theme 并取消下方注释：
+# foreground = f8f8f2
+# background = 282a36
+# palette = 0=#000000
+# palette = 1=#ff5555
+# palette = 2=#50fa7b
+# palette = 3=#f1fa8c
+# palette = 4=#bd93f9
+# palette = 5=#ff79c6
+# palette = 6=#8be9fd
+# palette = 7=#bbbbbb
+# palette = 8=#44475a
+# palette = 9=#ff5555
+# palette = 10=#50fa7b
+# palette = 11=#f1fa8c
+# palette = 12=#bd93f9
+# palette = 13=#ff79c6
+# palette = 14=#8be9fd
+# palette = 15=#ffffff
+
+# ------------------------------------------------------------------------------
+# 3. 窗口与外观 (跨平台兼容与状态保存)
+# ------------------------------------------------------------------------------
+window-padding-x = 10
+window-padding-y = 8
+window-padding-balance = true
+window-save-state = always
+window-theme = auto
+confirm-close-surface = false
+
+# 启动自动执行命令（按需开启）：
+# initial-command = claude
+
+# ------------------------------------------------------------------------------
+# 8. 按键绑定 (仅保留最基础直觉的分屏与翻页)
+# ------------------------------------------------------------------------------
+# 左右快速分屏与分屏最大化/还原
+keybind = cmd+d=new_split:right
+keybind = cmd+shift+enter=toggle_split_zoom
+
+# 终端翻页操作
+keybind = ctrl+j=scroll_page_up
+keybind = ctrl+k=scroll_page_down
+
+# ------------------------------------------------------------------------------
+# 9. 自定义 shaders
+# ------------------------------------------------------------------------------
+# 用法: 添加 custom-shader = "~/.config/ghostty/shaders/<shader文件名>.glsl"
+ 
+# 光标拖尾 来源: https://github.com/cap153/config/tree/main/ghostty/.config/ghostty
+custom-shader = "~/.config/ghostty/shaders/cursor_smear.glsl"
+
+# 辉光效果 来源: https://github.com/0xhckr/ghostty-shaders
+# custom-shader = "~/.config/ghostty/shaders/bloom-custom.glsl"
+
+# 更多光标特效分享: https://github.com/sahaj-b/ghostty-cursor-shaders
+# 更多光标特效分享: https://github.com/hced/ghostty-cursor-trails
+# 更多shaders分享: https://github.com/0xhckr/ghostty-shaders

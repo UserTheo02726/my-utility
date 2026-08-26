@@ -1,0 +1,64 @@
+# ---------- 语法高亮配色 ----------
+# 命令
+ble-face -s syntax_command           fg=81,bold        # 命令名: 亮蓝
+ble-face -s command_builtin          fg=228            # 内置命令: 柔黄
+ble-face -s command_builtin_dot      fg=228,bold
+ble-face -s command_alias            fg=114            # 别名: 绿
+ble-face -s command_function         fg=141,bold       # 函数: 紫
+ble-face -s command_keyword          fg=141            # 关键字: 紫
+ble-face -s command_jobs             fg=203,bold       # 任务: 珊瑚红
+ble-face -s command_file             fg=81             # 文件命令: 亮蓝
+ble-face -s command_directory        fg=117,underline  # 目录命令: 浅蓝下划线
+# 字符串与引用
+ble-face -s syntax_quoted            fg=114            # 字符串: 绿
+ble-face -s syntax_quotation         fg=114,bold
+ble-face -s syntax_escape            fg=215            # 转义符: 橙
+ble-face -s syntax_expr              fg=215            # 算术表达式
+# 变量
+ble-face -s syntax_varname           fg=117            # 变量: 浅蓝
+ble-face -s syntax_param_expansion   fg=135            # ${} 展开: 紫蓝
+ble-face -s varname_number           fg=215            # 数字: 橙
+ble-face -s varname_array            fg=215,bold
+ble-face -s varname_hash             fg=114,bold
+ble-face -s varname_export           fg=203,bold       # 导出变量: 红
+ble-face -s varname_readonly         fg=205
+ble-face -s varname_new              fg=114
+# 其他语法元素
+ble-face -s syntax_comment           fg=245            # 注释: 灰
+ble-face -s syntax_delimiter         fg=245,bold       # 分隔符
+ble-face -s syntax_glob              fg=203,bold       # 通配符: 红
+ble-face -s syntax_brace             fg=110,bold       # 花括号: 灰蓝
+ble-face -s syntax_tilde             fg=81,bold        # ~ 家目录
+ble-face -s syntax_document          fg=222            # heredoc 内容
+ble-face -s syntax_document_begin    fg=222,bold
+ble-face -s syntax_error             bg=203,fg=231     # 语法错误: 红底白字
+ble-face -s argument_option          fg=215            # --选项: 橙
+ble-face -s argument_error           fg=231,bg=225
+# 文件名补全
+ble-face -s filename_directory        underline,fg=117
+ble-face -s filename_directory_sticky underline,fg=231,bg=26
+ble-face -s filename_link             underline,fg=114
+ble-face -s filename_executable       underline,fg=84
+ble-face -s filename_other            underline
+ble-face -s filename_warning          underline,fg=203
+ble-face -s filename_orphan           underline,fg=16,bg=224
+
+# ---------- 自动补全与菜单 ----------
+ble-face -s auto_complete            fg=242            # 灰色预览
+ble/color/defface menu_selected            bg=25,fg=231      # 选中项: 深蓝底白字
+ble/color/defface menu_input               fg=81             # 输入字符
+ble/color/defface menu_filter              fg=215            # 过滤输入
+ble/color/defface menu_complete            fg=114,bold
+
+# ---------- 编辑器界面 ----------
+ble-face -s region                   bg=236            # 选区: 深灰
+ble-face -s disabled                 fg=245
+ble-face -s overwrite_mode           fg=203,bold
+ble/color/defface insert_mode              fg=114,bold
+ble/color/defface command_mode             fg=141,bold
+ble/color/defface error                    fg=203,bold
+ble/color/defface warning                  fg=215,bold
+ble/color/defface info                     fg=117
+ble/color/defface note                     fg=117
+ble-face -s vbell                    reverse
+ble-face -s vbell_flash              reverse,fg=203
